@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔎 subdomain-enum
+# 🔎 subfinder
 
 **Descubra subdomínios a partir de uma wordlist, direto pelo terminal.**
 
@@ -26,8 +26,8 @@
 🐧 **Testado apenas no Linux.**
 
 ```bash
-git clone https://github.com/SEU_USUARIO/subdomain-enum.git
-cd subdomain-enum
+git clone https://github.com/cybershadow-ng/subfinder.git
+cd subfinder
 python3 -m venv .venv
 source .venv/bin/activate
 pip3 install dnspython
@@ -36,14 +36,14 @@ pip3 install dnspython
 ## 🚀 Uso
 
 ```bash
-python3 main.py DOMINIO [WORDLIST]
+python3 subfinder.py DOMINIO [WORDLIST]
 ```
 
 | Cenário | Comando | Entradas |
 |---|---|---|
-| Rápido (padrão) | `python3 main.py exemplo.com` | 5.000 |
-| Completo | `python3 main.py exemplo.com wordlist-20k.txt` | 20.001 |
-| Lista própria | `python3 main.py exemplo.com minha_lista.txt` | a sua |
+| Rápido (padrão) | `python3 subfinder.py exemplo.com` | 5.000 |
+| Completo | `python3 subfinder.py exemplo.com wordlist-20k.txt` | 20.001 |
+| Lista própria | `python3 subfinder.py exemplo.com minha_lista.txt` | a sua |
 
 Exemplo de execução (valores ilustrativos):
 
