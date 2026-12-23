@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔎 subfinder
+# 🔎 Subfinder
 
 **Descubra subdomínios a partir de uma wordlist, direto pelo terminal.**
 
