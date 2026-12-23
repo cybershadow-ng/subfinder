@@ -83,3 +83,7 @@ Exemplo de execução (valores ilustrativos):
 ## 🤝 Contribuindo
 
 Sugestões e correções são bem-vindas. Abra uma *issue* descrevendo a ideia ou o problema, ou envie um *pull request*.
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Aiyran Libanori**.
